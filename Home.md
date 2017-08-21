@@ -1,1 +1,1 @@
-Welcome to the pyscreenshot wiki!
+Is there a wiki on this?
